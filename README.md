@@ -1,5 +1,3 @@
-![C++ course banner](images/banner.png)
-
 # ⚡ C++: Zero to Advanced (Day-wise)
 
 **119 days · 361 source files**
@@ -35,8 +33,6 @@ Every program in this repo was compiled with **`g++ -std=c++20 -Wall -Wextra -Wp
 
 ## 🎯 Phases
 
-![How the days are spread across topics](images/roadmap.png)
-
 | Phase | What you learn |
 |-------|----------------|
 | **Introduction** | What C++ is and where it is used, compilers and IDEs, CMake, the first program, namespaces, the build process, tokens and literals |
@@ -60,7 +56,7 @@ Every program in this repo was compiled with **`g++ -std=c++20 -Wall -Wextra -Wp
 
 **Prasanna Kumar Pandey**, NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110)
 
-Also by the author: [Python-Zero-to-Ultra-Advanced](https://github.com/prasanna6110/Python-Zero-to-Ultra-Advanced) · [Machine-Learning-Zero-to-Advanced](https://github.com/prasanna6110/Machine-Learning-Zero-to-Advanced) · [MATLAB-Zero-to-Advanced](https://github.com/prasanna6110/MATLAB-Zero-to-Advanced) · [SQL-Zero-to-Advanced](https://github.com/prasanna6110/SQL-Zero-to-Advanced) · [C-Programming-Zero-to-Advanced](https://github.com/prasanna6110/C-Programming-Zero-to-Advanced) · [Java-Zero-to-Advanced](https://github.com/prasanna6110/Java-Zero-to-Advanced)
+Also by the author: [Python-Zero-to-Advanced](https://github.com/prasanna6110/Python-Zero-to-Advanced) · [Machine-Learning-Zero-to-Advanced](https://github.com/prasanna6110/Machine-Learning-Zero-to-Advanced) · [MATLAB-Zero-to-Advanced](https://github.com/prasanna6110/MATLAB-Zero-to-Advanced) · [SQL-Zero-to-Advanced](https://github.com/prasanna6110/SQL-Zero-to-Advanced) · [C-Programming-Zero-to-Advanced](https://github.com/prasanna6110/C-Programming-Zero-to-Advanced) · [Java-Zero-to-Advanced](https://github.com/prasanna6110/Java-Zero-to-Advanced)
 
 If this course helps you, please ⭐ star the repo and share it!
 
