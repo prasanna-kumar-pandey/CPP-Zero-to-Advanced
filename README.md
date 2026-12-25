@@ -56,7 +56,7 @@ Every program in this repo was compiled with **`g++ -std=c++20 -Wall -Wextra -Wp
 
 ## 👤 Author
 
-**Prasanna Kumar Pandey**, PhD scholar (Electrical Engineering), NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110) · LinkedIn: [prasanna-kumar-pandey](https://www.linkedin.com/in/prasanna-kumar-pandey)
+**Prasanna Kumar Pandey**, PhD Scholar (Electrical Engineering, Artificial Neural Networks), NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110) · LinkedIn: [prasanna-kumar-pandey](https://www.linkedin.com/in/prasanna-kumar-pandey)
 
 More from me: [Python](https://github.com/prasanna6110/Python-Zero-to-Advanced) · [Machine Learning](https://github.com/prasanna6110/Machine-Learning-Zero-to-Advanced) · [MATLAB](https://github.com/prasanna6110/MATLAB-Zero-to-Advanced) · [SQL](https://github.com/prasanna6110/SQL-Zero-to-Advanced) · [C](https://github.com/prasanna6110/C-Programming-Zero-to-Advanced) · [Java](https://github.com/prasanna6110/Java-Zero-to-Advanced) · [DSA with Java](https://github.com/prasanna6110/DSA-with-Java) · [AgentML Studio](https://github.com/prasanna6110/AgentML-Studio)
 
