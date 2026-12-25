@@ -1,3 +1,5 @@
+![C++ course banner](images/banner.png)
+
 # ⚡ C++: Zero to Advanced (Day-wise)
 
 **119 days · 361 source files**
@@ -32,6 +34,8 @@ Some files contain lines like these (they are normal comments):
 Every program in this repo was compiled with **`g++ -std=c++20 -Wall -Wextra -Wpedantic`** (zero warnings, except one lesson that shows a warning on purpose and says so) and run with its sample input under **AddressSanitizer** and **UndefinedBehaviorSanitizer**, which catch memory errors, leaks and undefined behaviour. The outputs were checked by hand.
 
 ## 🎯 Phases
+
+![How the days are spread across topics](images/roadmap.png)
 
 | Phase | What you learn |
 |-------|----------------|
