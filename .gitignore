@@ -1,0 +1,37 @@
+# Object files, libraries and executables
+*.o
+*.obj
+*.exe
+*.out
+a.out
+*.dSYM/
+*.a
+*.lib
+*.so
+*.dll
+*.pdb
+*.ilk
+
+# Compiled programs have no extension: ignore them, keep sources, notes and build files
+Day-*/*
+!Day-*/*.*
+!Day-*/Makefile
+!Day-*/include/
+!Day-*/src/
+
+# Build folders (CMake, Make)
+build/
+cmake-build-*/
+Day-*/build/
+
+# Files the examples and projects create while running
+Day-*/*.ppm
+Day-*/*.log
+Day-*/*.bin
+Day-*/*.dat
+Day-*/*.lzw
+
+# Editors
+.vscode/
+.idea/
+.vs/
